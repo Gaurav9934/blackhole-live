@@ -52,23 +52,30 @@ trap 'kill "$CLOCK_PID" 2>/dev/null || true' EXIT
 # Default ticker headlines (used only if no
 # headline file is found)
 #############################################
+
 DEFAULT_HEADLINES=(
-    "The James Webb Space Telescope continues revealing the Universe in extraordinary infrared detail."
-    "Webb is looking deeper into cosmic history, studying some of the earliest galaxies ever observed."
-    "Astronomers are using Webb to investigate the atmospheres and chemistry of distant exoplanets."
-    "Infrared observations are revealing stellar nurseries hidden behind dense clouds of cosmic dust."
-    "Webb is helping scientists investigate how the first galaxies formed and evolved after the Big Bang."
-    "Distant galaxies observed by Webb are giving astronomers new clues about the evolution of the cosmos."
-    "Webb observations are revealing complex chemistry in the regions where stars and planets are born."
-    "Young planetary systems are helping scientists understand how worlds form around distant stars."
-    "Webb continues studying protoplanetary disks where the building blocks of new planets are taking shape."
-    "Astronomers are using Webb to explore the environments surrounding supermassive black holes."
-    "The Euclid mission is mapping billions of galaxies to investigate the nature of dark matter and dark energy."
-    "The Vera C. Rubin Observatory is beginning a new era of wide-field astronomical observations of the Southern Sky."
-    "Gravitational-wave observatories are opening another window onto violent events across the Universe."
-    "Scientists are combining observations from Webb and other observatories to build a more complete picture of cosmic evolution."
-    "Every deep-space observation adds another piece to the story of how galaxies, stars, and planets came to exist."
+    "Supermassive black holes are among the most powerful and mysterious objects in the Universe."
+    "Astronomers are using the James Webb Space Telescope to investigate how the earliest black holes formed."
+    "Scientists are studying how black holes grow by pulling gas and dust from their surroundings."
+    "The event horizon marks the boundary beyond which nothing, not even light, can escape a black hole."
+    "Sagittarius A*, the supermassive black hole at the center of the Milky Way, continues to attract scientific attention."
+    "Astronomers are investigating how some black holes became billions of times more massive than the Sun."
+    "Powerful jets from active black holes can extend thousands of light-years into surrounding galaxies."
+    "The collision of two black holes produces gravitational waves that travel across spacetime."
+    "Scientists are using gravitational-wave detectors to discover black hole mergers across the Universe."
+    "James Webb observations are helping astronomers investigate the mysterious origins of early supermassive black holes."
+    "Could primordial black holes have formed moments after the Big Bang? Scientists continue investigating this possibility."
+    "Black holes can bend spacetime so dramatically that even light follows curved paths around them."
+    "Astronomers are studying accretion disks to understand how matter behaves near black holes."
+    "The Event Horizon Telescope is advancing our understanding of black holes through horizon-scale imaging."
+    "Scientists are investigating Hawking radiation and the possibility that black holes slowly lose energy over time."
+    "Some black holes are surrounded by extremely hot gas that produces powerful X-ray emissions."
+    "Intermediate-mass black holes may help explain the connection between stellar-mass and supermassive black holes."
+    "Black holes are influencing the evolution of galaxies by releasing enormous amounts of energy into their surroundings."
+    "Researchers are exploring whether merging black holes can create powerful gravitational recoil and unusual cosmic motion."
+    "Every new black hole observation brings scientists closer to understanding gravity, spacetime, and the evolution of the Universe."
 )
+
 
 #############################################
 # prepare_ticker: builds the ticker text for
